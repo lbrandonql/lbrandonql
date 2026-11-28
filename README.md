@@ -15,4 +15,14 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-Testing
+Hello there!
+
+My name is Brandon, currently a student who's always innovating and bringing new ideas to life! I love learning new technologies, especially when they allow me to enhance the user experience and make interacting with my programs even more enjoyable!
+
+I specialize in Python, Java, and SQL! I'm currently learning more about Cloud Services, especially AWS!
+
+Don't be afraid to reach out and connect with me, you can find me below!
+
+[LinkedIn](www.linkedin.com/in/brandonluu29)
+
+
