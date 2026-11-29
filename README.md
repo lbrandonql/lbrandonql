@@ -21,7 +21,7 @@ My name is Brandon, currently a student who's always innovating and bringing new
 
 I specialize in Python, Java, and SQL! I'm currently learning more about Cloud Services, specifically Amazon Web Services Cloud Practitioner course! Some hobbies of mine include reading, biking, and watching movies! 
 
-Don't be afraid to reach out and connect with me, you can find me below!
+Check out some of my pinned projects below, and don't be afraid to reach out and connect with me, you can find me below!
 
 [LinkedIn](www.linkedin.com/in/brandonluu29)
 
